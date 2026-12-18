@@ -1,0 +1,11 @@
+question_id,question,expected_keyword,in_handbook
+Q01,What is the annual tuition fee for the Full-Year Science Batch?,"48,000",True
+Q02,What are the timings of the Evening Batch?,6:15,True
+Q03,What minimum attendance percentage is required each quarter?,80,True
+Q04,When does Phase 1 of the full-syllabus mock board examinations begin?,12 January 2027,True
+Q05,How many days long is the annual Diwali vacation?,9,True
+Q06,What percentage tuition refund is given if a student withdraws within 14 days?,85,True
+Q07,In which rooms are the weekly open doubt sessions held?,204,True
+Q08,Does Sankalp Scholars Academy provide hostel accommodation for outstation students?,,False
+Q09,What is the monthly bus transport fee from Bopal to the Navrangpura campus?,,False
+Q10,What dress code or uniform colour is mandatory for students on weekdays?,,False

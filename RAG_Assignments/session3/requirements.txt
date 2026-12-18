@@ -1,0 +1,6 @@
+faiss-cpu
+chromadb
+sentence-transformers
+numpy
+pandas
+jupyter

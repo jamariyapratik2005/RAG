@@ -1,0 +1,7 @@
+pypdf
+chromadb
+sentence-transformers
+numpy
+pandas
+google-genai
+streamlit
