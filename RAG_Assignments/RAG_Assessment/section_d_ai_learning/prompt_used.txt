@@ -1,0 +1,4 @@
+SECTION D — DELIVERABLE 1: EXACT PROMPT GIVEN TO THE AI TOOL
+
+Prompt:
+"Write a Python 3 script that reads a plain-text food delivery refund policy file ('refund_policy.txt') from disk, splits it into fixed-size chunks, generates embeddings using sentence-transformers ('all-MiniLM-L6-v2'), and stores them in a FAISS IndexFlatL2 index. Then run an interactive command-line loop where the user types a question, the script retrieves the top-2 most relevant chunks from FAISS, builds a structured RAG prompt using those chunks as context, and prints the retrieved chunks, the assembled prompt, and a simulated placeholder answer string (no live API call needed). Exit the loop cleanly when the user types 'quit'."

@@ -1,0 +1,6 @@
+SECTION D — DELIVERABLE 3: EXPLANATION OF CHANGES (3–4 LINES)
+
+1. Replaced the AI's fixed 200-character slicing with sentence-aware chunking (plus 1-sentence overlap) because character slicing cut refund sentences in half and broke policy context.
+2. Added `safe_k = min(2, index.ntotal)` and filtered out `-1` indices so FAISS never crashes or retrieves the wrong chunk (`chunks[-1]`) if a short policy file produces only 1 chunk.
+3. Hardened the prompt with an explicit context-only instruction and an "I don't know" fallback so the LLM cannot hallucinate outside refund rules.
+4. Added `.strip().lower()` checks on CLI input and rejected blank queries so typing `' Quit '` exits cleanly without crashing or running empty searches.
